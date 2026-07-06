@@ -18,6 +18,17 @@ Human Skills Guardian AI is an AI-powered multi-agent assessment platform that e
 - 📥 Downloadable Assessment Report
 - 💬 Conversational Streamlit Interface
 - 🔄 Automatic Demo Mode during API Unavailability
+- 🖥 Streamlit Web Dashboard
+
+---
+
+🤖 Multi-Agent Architecture
+
+• Interview Agent
+• Evidence Agent
+• Scoring Agent
+• Growth Agent
+• Reflection Agent
 
 ---
 
@@ -93,12 +104,13 @@ HumanSkills Guardian AI/
 │   └── memory.py              # Persistent and session-level memory management
 ├── prompts/                   # Raw system prompts and agent instructions (YAML/txt)
 ├── frontend/
-│   └── app.py                 # Streamlit-based user interface
+│   └── app.py                 # Alternative UI prototype
 ├── docs/                      # Documentation and architecture diagrams
 ├── tests/                     # Unit and integration test suites
 ├── .env.example               # Example environment variable configuration
 ├── .gitignore                 # Files and folders to exclude from version control
-├── main.py                    # Main backend/CLI entry point
+├── app.py                     # Main streamlit application
+├── main.py                    # CLI entry point
 └── requirements.txt           # Python package dependencies
 ```
 
@@ -173,7 +185,7 @@ Download Assessment Report
 5. **Run the application:**
    - **Frontend (Streamlit):**
      ```bash
-     streamlit run frontend/app.py
+     streamlit run app.py
      ```
    - **CLI Mode:**
      ```bash
@@ -185,10 +197,38 @@ Download Assessment Report
 ## 💡 Demo Mode
 
 To ensure uninterrupted demonstrations, the application automatically switches to **Demo Mode** if the Gemini API is temporarily unavailable due to quota limits or connectivity issues.
-
-This allows the complete assessment pipeline—including scoring, growth planning, visualization, and reporting—to remain fully functional during presentations and testing.
-
+    This allows the complete assessment pipeline—including scoring, growth planning, visualization, and reporting—to remain fully functional during presentations and testing.
+(🎥 Demo : 
+No login is required.
+Simply launch the application and click Start Assessment to begin the AI-powered interview.)
 ---
 
 ## 🤝 License
 This project is licensed under the Apache 2.0 License.
+
+---
+
+🏆 Kaggle AI Agents Intensive Vibe Coding Capstone
+
+This project was developed as a submission for the Kaggle AI Agents: Intensive Vibe Coding Capstone Project (2026) under the Agents for Good track.
+      It demonstrates practical applications of multi-agent AI systems for assessing and developing essential human skills through conversational intelligence, evidence-based reasoning, personalized coaching, and reflective AI evaluation.
+
+📌 **Kaggle AI Agent Concepts Demonstrated**
+
+✅ Multi-Agent Architecture
+
+✅ Agent Orchestration
+
+✅ Session Memory
+
+✅ Evidence-based Reasoning
+
+✅ Adaptive Conversational Agent
+
+✅ AI Reflection & Self-Evaluation
+
+✅ Personalized Recommendation Generation
+
+✅ Deployable Streamlit Interface
+
+✅ Google Gemini 2.5 Flash Integration
