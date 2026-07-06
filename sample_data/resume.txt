@@ -1,0 +1,15 @@
+John Doe
+
+Software Engineering Student
+
+Led a team of five students during a hackathon.
+
+Developed an AI chatbot using Gemini.
+
+Presented project results to faculty members.
+
+Mentored junior students in Python.
+
+Solved bugs collaboratively during team projects.
+
+Volunteered in community education programs.
